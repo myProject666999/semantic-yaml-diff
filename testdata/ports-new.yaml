@@ -1,0 +1,11 @@
+spec:
+  ports:
+    - name: http
+      containerPort: 8080
+      protocol: TCP
+    - name: metrics
+      containerPort: 9091
+      protocol: TCP
+    - name: admin
+      containerPort: 80
+      protocol: TCP

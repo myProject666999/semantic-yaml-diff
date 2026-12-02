@@ -1,0 +1,7 @@
+services:
+  - name: db
+    replicas: 1
+    role: primary
+  - name: db
+    replicas: 2
+    role: replica

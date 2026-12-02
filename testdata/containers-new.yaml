@@ -1,0 +1,10 @@
+# 部署清单（新版本）
+containers:
+  # sidecar 日志采集容器（被移动到 web 前面）
+  - name: sidecar
+    port: 8080
+    image: fluentd:1
+  # web 主服务，端口规范写成 80（与 080 语义相同）
+  - name: web
+    port: 80
+    image: nginx:1.25

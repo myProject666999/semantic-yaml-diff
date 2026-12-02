@@ -1,0 +1,7 @@
+containers:
+  - name: sidecar
+    port: 8080
+    image: fluentd:1
+  - name: web
+    port: 80
+    image: nginx:1.25

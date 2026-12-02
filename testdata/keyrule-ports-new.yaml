@@ -1,0 +1,8 @@
+spec:
+  ports:
+    - protocol: tcp
+      containerPort: 9090
+      target: metrics-new
+    - protocol: tcp
+      containerPort: 9091
+      target: debug-new
